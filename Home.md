@@ -64,7 +64,7 @@ S1 o>c.acceptoffer() S2+
 S1 o>c.rejectoffer() S3
 S3 b|b:B>c.makeOffer(p) S1
 `
-![alt text](./images/example1.png)
+![alt text](https://github.com/loctet/Parser_PY/blob/main/images/example1.png)
 
 ## Generated JSON file for that example 
 
@@ -190,7 +190,7 @@ The external call is here `S1 o<c.ao() S2+` it will generate the `OK` and `NOK` 
 
 Output will be 
 
-![alt text](./images/example2.png)
+![alt text](https://github.com/loctet/Parser_PY/blob/main/images/example2.png)
 
 ## Data JSON 
 `
